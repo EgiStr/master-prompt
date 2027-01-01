@@ -1,0 +1,10 @@
+{
+  "name": "master-prompt",
+  "description": "Turns a rough prompt into an expert, goal-driven prompt, and teaches you the words experts use.",
+  "version": "0.1.0",
+  "author": { "name": "EgiStr" },
+  "homepage": "https://github.com/EgiStr/master-prompt",
+  "repository": "https://github.com/EgiStr/master-prompt",
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "skill", "research", "vocabulary"]
+}

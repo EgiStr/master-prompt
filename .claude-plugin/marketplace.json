@@ -1,0 +1,13 @@
+{
+  "name": "master-prompt",
+  "description": "A Claude Code skill that rewrites rough prompts the way an expert would.",
+  "owner": { "name": "EgiStr" },
+  "plugins": [
+    {
+      "name": "master-prompt",
+      "source": "./",
+      "description": "Researches how professionals do the work, teaches the expert words, then rewrites your prompt with them.",
+      "version": "0.1.0"
+    }
+  ]
+}
