@@ -59,7 +59,7 @@ Each side is one run in a fresh Claude Code session with the same model (Claude 
 
 ![Two similar arcade dodging games on dark backgrounds.](docs/images/game-before-after.jpg)
 
-The master prompt changed what is underneath: separate modules, automated tests and a production build, where the rough prompt gave one HTML file. For a small game, the rough prompt may be all you need.
+The master prompt changed what is underneath: separate modules, automated tests and a production build, where the rough prompt gave one HTML file. The 6 tests pass and the build runs, but the session hit its 25-minute limit before its final report. The rough prompt took 90 seconds. For a small game, it may be all you need.
 
 ## Credits
 
